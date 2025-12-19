@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Resultados de Procesamiento - Vision Artificial</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            margin: 0;
+            padding: 20px;
+        }
+        .container {
+            max-width: 1400px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 15px;
+            padding: 30px;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.2);
+        }
+        h1 {
+            color: #2c3e50;
+            text-align: center;
+            margin-bottom: 10px;
+            font-size: 2.5em;
+        }
+        .subtitle {
+            text-align: center;
+            color: #7f8c8d;
+            margin-bottom: 30px;
+        }
+        .timestamp {
+            text-align: center;
+            color: #95a5a6;
+            font-size: 0.9em;
+            margin-bottom: 30px;
+        }
+        .tecnica {
+            margin-bottom: 40px;
+            border: 2px solid #ecf0f1;
+            border-radius: 10px;
+            padding: 20px;
+            transition: all 0.3s;
+        }
+        .tecnica:hover {
+            box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+            transform: translateY(-5px);
+        }
+        .tecnica h2 {
+            color: #3498db;
+            margin-top: 0;
+            border-bottom: 3px solid #3498db;
+            padding-bottom: 10px;
+        }
+        .descripcion {
+            color: #555;
+            font-style: italic;
+            margin-bottom: 15px;
+        }
+        .galeria {
+            text-align: center;
+            margin: 20px 0;
+        }
+        .galeria img {
+            max-width: 100%;
+            border-radius: 8px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+        }
+        .estadisticas {
+            background: #f8f9fa;
+            border-radius: 8px;
+            padding: 15px;
+            margin-top: 20px;
+        }
+        .estadisticas h3 {
+            margin-top: 0;
+            color: #2c3e50;
+        }
+        .stat-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 15px;
+            margin-top: 15px;
+        }
+        .stat-item {
+            background: white;
+            padding: 15px;
+            border-radius: 5px;
+            border-left: 4px solid #3498db;
+        }
+        .stat-label {
+            color: #7f8c8d;
+            font-size: 0.9em;
+        }
+        .stat-value {
+            color: #2c3e50;
+            font-size: 1.5em;
+            font-weight: bold;
+        }
+        .footer {
+            text-align: center;
+            margin-top: 40px;
+            padding-top: 20px;
+            border-top: 2px solid #ecf0f1;
+            color: #95a5a6;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🖼️ Resultados de Procesamiento de Imágenes</h1>
+        <div class="subtitle">Vision Artificial - Master IA</div>
+        <div class="timestamp">Generado: 18 de December de 2025 a las 21:59:16</div>
+        
+        <div class="estadisticas">
+            <h3>📊 Estadísticas Generales</h3>
+            <div class="stat-grid">
+                <div class="stat-item">
+                    <div class="stat-label">Imágenes Procesadas</div>
+                    <div class="stat-value">4</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-label">Técnicas Aplicadas</div>
+                    <div class="stat-value">6</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-label">Total Procesamientos</div>
+                    <div class="stat-value">24</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-label">Tiempo Total</div>
+                    <div class="stat-value">17.5s</div>
+                </div>
+            </div>
+        </div>
+
+        <div class="tecnica">
+            <h2>Corrección Gamma</h2>
+            <div class="descripcion">Ajuste de brillo mediante s = c·r^γ</div>
+            <div class="galeria">
+                <img src="correcciones_gamma/galeria_4_imagenes_correcciones_gamma.png" alt="Corrección Gamma">
+            </div>
+            <div style="text-align: right; color: #7f8c8d; font-size: 0.9em;">
+                ⏱️ Tiempo de ejecución: 2.56s
+            </div>
+        </div>
+
+        <div class="tecnica">
+            <h2>Transformación Logarítmica</h2>
+            <div class="descripcion">Compresión de rango dinámico s = c·log(1+r)</div>
+            <div class="galeria">
+                <img src="transformaciones_logaritmicas/galeria_4_imagenes_transformaciones_logaritmicas.png" alt="Transformación Logarítmica">
+            </div>
+            <div style="text-align: right; color: #7f8c8d; font-size: 0.9em;">
+                ⏱️ Tiempo de ejecución: 1.65s
+            </div>
+        </div>
+
+        <div class="tecnica">
+            <h2>Ecualización de Histograma</h2>
+            <div class="descripcion">Redistribución de intensidades mediante CDF</div>
+            <div class="galeria">
+                <img src="ecualizacion_histograma/galeria_4_imagenes_ecualizacion_histograma.png" alt="Ecualización de Histograma">
+            </div>
+            <div style="text-align: right; color: #7f8c8d; font-size: 0.9em;">
+                ⏱️ Tiempo de ejecución: 1.33s
+            </div>
+        </div>
+
+        <div class="tecnica">
+            <h2>Estiramiento Lineal</h2>
+            <div class="descripcion">Normalización al rango completo [0,1]</div>
+            <div class="galeria">
+                <img src="estiramiento_lineal/galeria_4_imagenes_estiramiento_lineal.png" alt="Estiramiento Lineal">
+            </div>
+            <div style="text-align: right; color: #7f8c8d; font-size: 0.9em;">
+                ⏱️ Tiempo de ejecución: 3.90s
+            </div>
+        </div>
+
+        <div class="tecnica">
+            <h2>Estiramiento No Lineal</h2>
+            <div class="descripcion">Función sigmoide para contraste selectivo</div>
+            <div class="galeria">
+                <img src="estiramiento_no_lineal/galeria_4_imagenes_estiramiento_no_lineal.png" alt="Estiramiento No Lineal">
+            </div>
+            <div style="text-align: right; color: #7f8c8d; font-size: 0.9em;">
+                ⏱️ Tiempo de ejecución: 4.35s
+            </div>
+        </div>
+
+        <div class="tecnica">
+            <h2>Transformación Negativa</h2>
+            <div class="descripcion">Inversión de intensidades s = 255 - r</div>
+            <div class="galeria">
+                <img src="transformaciones_negativas/galeria_4_imagenes_transformaciones_negativas.png" alt="Transformación Negativa">
+            </div>
+            <div style="text-align: right; color: #7f8c8d; font-size: 0.9em;">
+                ⏱️ Tiempo de ejecución: 3.71s
+            </div>
+        </div>
+
+        <div class="footer">
+            <p>Sistema de Procesamiento Automático de Imágenes</p>
+            <p>Desarrollado para el Master en IA - Vision Artificial</p>
+        </div>
+    </div>
+</body>
+</html>

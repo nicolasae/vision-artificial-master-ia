@@ -1,0 +1,25 @@
+imagen,tecnica,parametros,ruta_salida,ruta_histograma
+3219.png,Estiramiento Lineal,"{""min_out"": 0, ""max_out"": 255}",PAPER_INSUMOS\02_imagenes_procesadas\3219\3219_estiramiento_lineal.png,PAPER_INSUMOS\04_histogramas\3219\histograma_3219_estiramiento_lineal.png
+3219.png,Estiramiento No Lineal,"{""k"": 10, ""x0"": 0.5}",PAPER_INSUMOS\02_imagenes_procesadas\3219\3219_estiramiento_no_lineal.png,PAPER_INSUMOS\04_histogramas\3219\histograma_3219_estiramiento_no_lineal.png
+3219.png,Corrección Gamma,"{""gamma"": 0.3}",PAPER_INSUMOS\02_imagenes_procesadas\3219\3219_correccion_gamma.png,PAPER_INSUMOS\04_histogramas\3219\histograma_3219_correccion_gamma.png
+3219.png,Transformación Logarítmica,"{""c"": 1.0}",PAPER_INSUMOS\02_imagenes_procesadas\3219\3219_transformacion_log.png,PAPER_INSUMOS\04_histogramas\3219\histograma_3219_transformacion_log.png
+3219.png,Negativo,{},PAPER_INSUMOS\02_imagenes_procesadas\3219\3219_negativo.png,PAPER_INSUMOS\04_histogramas\3219\histograma_3219_negativo.png
+3219.png,Ecualización Histograma,{},PAPER_INSUMOS\02_imagenes_procesadas\3219\3219_ecualizacion_histograma.png,PAPER_INSUMOS\04_histogramas\3219\histograma_3219_ecualizacion_histograma.png
+5013.png,Estiramiento Lineal,"{""min_out"": 0, ""max_out"": 255}",PAPER_INSUMOS\02_imagenes_procesadas\5013\5013_estiramiento_lineal.png,PAPER_INSUMOS\04_histogramas\5013\histograma_5013_estiramiento_lineal.png
+5013.png,Estiramiento No Lineal,"{""k"": 10, ""x0"": 0.5}",PAPER_INSUMOS\02_imagenes_procesadas\5013\5013_estiramiento_no_lineal.png,PAPER_INSUMOS\04_histogramas\5013\histograma_5013_estiramiento_no_lineal.png
+5013.png,Corrección Gamma,"{""gamma"": 0.3}",PAPER_INSUMOS\02_imagenes_procesadas\5013\5013_correccion_gamma.png,PAPER_INSUMOS\04_histogramas\5013\histograma_5013_correccion_gamma.png
+5013.png,Transformación Logarítmica,"{""c"": 1.0}",PAPER_INSUMOS\02_imagenes_procesadas\5013\5013_transformacion_log.png,PAPER_INSUMOS\04_histogramas\5013\histograma_5013_transformacion_log.png
+5013.png,Negativo,{},PAPER_INSUMOS\02_imagenes_procesadas\5013\5013_negativo.png,PAPER_INSUMOS\04_histogramas\5013\histograma_5013_negativo.png
+5013.png,Ecualización Histograma,{},PAPER_INSUMOS\02_imagenes_procesadas\5013\5013_ecualizacion_histograma.png,PAPER_INSUMOS\04_histogramas\5013\histograma_5013_ecualizacion_histograma.png
+2157.png,Estiramiento Lineal,"{""min_out"": 0, ""max_out"": 255}",PAPER_INSUMOS\02_imagenes_procesadas\2157\2157_estiramiento_lineal.png,PAPER_INSUMOS\04_histogramas\2157\histograma_2157_estiramiento_lineal.png
+2157.png,Estiramiento No Lineal,"{""k"": 10, ""x0"": 0.5}",PAPER_INSUMOS\02_imagenes_procesadas\2157\2157_estiramiento_no_lineal.png,PAPER_INSUMOS\04_histogramas\2157\histograma_2157_estiramiento_no_lineal.png
+2157.png,Corrección Gamma,"{""gamma"": 0.3}",PAPER_INSUMOS\02_imagenes_procesadas\2157\2157_correccion_gamma.png,PAPER_INSUMOS\04_histogramas\2157\histograma_2157_correccion_gamma.png
+2157.png,Transformación Logarítmica,"{""c"": 1.0}",PAPER_INSUMOS\02_imagenes_procesadas\2157\2157_transformacion_log.png,PAPER_INSUMOS\04_histogramas\2157\histograma_2157_transformacion_log.png
+2157.png,Negativo,{},PAPER_INSUMOS\02_imagenes_procesadas\2157\2157_negativo.png,PAPER_INSUMOS\04_histogramas\2157\histograma_2157_negativo.png
+2157.png,Ecualización Histograma,{},PAPER_INSUMOS\02_imagenes_procesadas\2157\2157_ecualizacion_histograma.png,PAPER_INSUMOS\04_histogramas\2157\histograma_2157_ecualizacion_histograma.png
+3706.png,Estiramiento Lineal,"{""min_out"": 0, ""max_out"": 255}",PAPER_INSUMOS\02_imagenes_procesadas\3706\3706_estiramiento_lineal.png,PAPER_INSUMOS\04_histogramas\3706\histograma_3706_estiramiento_lineal.png
+3706.png,Estiramiento No Lineal,"{""k"": 10, ""x0"": 0.5}",PAPER_INSUMOS\02_imagenes_procesadas\3706\3706_estiramiento_no_lineal.png,PAPER_INSUMOS\04_histogramas\3706\histograma_3706_estiramiento_no_lineal.png
+3706.png,Corrección Gamma,"{""gamma"": 0.3}",PAPER_INSUMOS\02_imagenes_procesadas\3706\3706_correccion_gamma.png,PAPER_INSUMOS\04_histogramas\3706\histograma_3706_correccion_gamma.png
+3706.png,Transformación Logarítmica,"{""c"": 1.0}",PAPER_INSUMOS\02_imagenes_procesadas\3706\3706_transformacion_log.png,PAPER_INSUMOS\04_histogramas\3706\histograma_3706_transformacion_log.png
+3706.png,Negativo,{},PAPER_INSUMOS\02_imagenes_procesadas\3706\3706_negativo.png,PAPER_INSUMOS\04_histogramas\3706\histograma_3706_negativo.png
+3706.png,Ecualización Histograma,{},PAPER_INSUMOS\02_imagenes_procesadas\3706\3706_ecualizacion_histograma.png,PAPER_INSUMOS\04_histogramas\3706\histograma_3706_ecualizacion_histograma.png

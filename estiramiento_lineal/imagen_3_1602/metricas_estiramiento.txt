@@ -1,0 +1,36 @@
+============================================================
+MÉTRICAS DE ESTIRAMIENTO LINEAL - imagen_3_1602
+============================================================
+
+ESTIRAMIENTO DE CONTRASTE LINEAL:
+------------------------------------------------------------
+Mapea el rango [min, max] al rango completo [0, 1]
+Fórmula: s = (r - r_min) / (r_max - r_min)
+
+COMPARACIÓN DE MÉTRICAS:
+------------------------------------------------------------
+SSIM (similitud estructural): 1.0000
+  → Valor cercano a 1 indica alta similitud con la original
+
+SNR (relación señal-ruido): 314.50 dB
+  → SNR alto: buena calidad de procesamiento
+
+Entropía original: 3.9674
+Entropía procesada: 3.9674
+  → Cambio: +0.00%
+
+Desviación estándar original: 0.0753
+Desviación estándar procesada: 0.0753
+  → Cambio: +0.00% (mayor std = mejor contraste)
+
+Rango dinámico original: [0.0000, 1.0000]
+Rango dinámico procesado: [0.0000, 1.0000]
+
+INTERPRETACIÓN:
+------------------------------------------------------------
+El estiramiento lineal expande el rango de intensidades
+comprimido [0, 0.3] al rango completo [0, 1], mejorando
+significativamente el contraste de la imagen.
+
+El histograma estirado se distribuye uniformemente en todo
+el rango disponible, haciendo más visibles los detalles.

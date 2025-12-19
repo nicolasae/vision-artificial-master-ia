@@ -1,0 +1,30 @@
+Transformación Logarítmica (c = 1.0) - Método Normalizado
+============================================================
+Archivo: imagen_1_5172.png
+Dimensiones: (720, 1080)
+Factor de escala (c): 1.0
+
+IMAGEN ORIGINAL:
+  Rango dinámico: 0.9999
+  Desviación estándar: 0.0665
+  Entropía: 3.2943
+
+IMAGEN PROCESADA:
+  Rango dinámico: 1.0000
+  Desviación estándar: 0.0755
+  Entropía: 3.8230
+
+MÉTRICAS DE CALIDAD:
+  SSIM: 0.9617 (1.0 = idénticas)
+  SNR: 1.2397 dB
+
+DIFERENCIAS (Procesada - Original):
+  Δ Rango: +0.0001
+  Δ Desviación estándar: +0.0089
+  Δ Entropía: +0.5287
+
+INTERPRETACIÓN:
+  La transformación logarítmica:
+  - Expande regiones oscuras (aclara detalles)
+  - Comprime regiones claras
+  - Útil para imágenes con alto rango dinámico

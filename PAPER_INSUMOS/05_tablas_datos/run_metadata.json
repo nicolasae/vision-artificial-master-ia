@@ -1,0 +1,107 @@
+{
+  "fecha_ejecucion": "2025-12-18T22:05:52.877010",
+  "imagenes_procesadas": [
+    {
+      "nombre": "3219.png",
+      "id": "3219",
+      "shape": [
+        720,
+        1080,
+        3
+      ],
+      "mosaico": "PAPER_INSUMOS\\03_mosaicos_comparativos\\mosaico_comparativo_3219.png"
+    },
+    {
+      "nombre": "5013.png",
+      "id": "5013",
+      "shape": [
+        720,
+        1080,
+        3
+      ],
+      "mosaico": "PAPER_INSUMOS\\03_mosaicos_comparativos\\mosaico_comparativo_5013.png"
+    },
+    {
+      "nombre": "2157.png",
+      "id": "2157",
+      "shape": [
+        720,
+        1080,
+        3
+      ],
+      "mosaico": "PAPER_INSUMOS\\03_mosaicos_comparativos\\mosaico_comparativo_2157.png"
+    },
+    {
+      "nombre": "3706.png",
+      "id": "3706",
+      "shape": [
+        720,
+        1080,
+        3
+      ],
+      "mosaico": "PAPER_INSUMOS\\03_mosaicos_comparativos\\mosaico_comparativo_3706.png"
+    }
+  ],
+  "tecnicas_aplicadas": [
+    {
+      "nombre": "Estiramiento Lineal",
+      "codigo": "estiramiento_lineal",
+      "parametros": {
+        "min_out": 0,
+        "max_out": 255
+      }
+    },
+    {
+      "nombre": "Estiramiento No Lineal",
+      "codigo": "estiramiento_no_lineal",
+      "parametros": {
+        "k": 10,
+        "x0": 0.5
+      }
+    },
+    {
+      "nombre": "Corrección Gamma",
+      "codigo": "correccion_gamma",
+      "parametros": {
+        "gamma": 0.3
+      }
+    },
+    {
+      "nombre": "Transformación Logarítmica",
+      "codigo": "transformacion_log",
+      "parametros": {
+        "c": 1.0
+      }
+    },
+    {
+      "nombre": "Negativo",
+      "codigo": "negativo",
+      "parametros": {}
+    },
+    {
+      "nombre": "Ecualización Histograma",
+      "codigo": "ecualizacion_histograma",
+      "parametros": {}
+    }
+  ],
+  "estructura_salida": {
+    "originales": "PAPER_INSUMOS\\01_originales",
+    "procesadas": "PAPER_INSUMOS\\02_imagenes_procesadas",
+    "mosaicos": "PAPER_INSUMOS\\03_mosaicos_comparativos",
+    "histogramas": "PAPER_INSUMOS\\04_histogramas",
+    "tablas": "PAPER_INSUMOS\\05_tablas_datos",
+    "csv_resultados": "PAPER_INSUMOS\\05_tablas_datos\\resumen_resultados.csv"
+  },
+  "estadisticas": {
+    "total_imagenes": 4,
+    "total_tecnicas": 6,
+    "total_procesamientos": 24,
+    "archivos_generados": {
+      "imagenes_procesadas": 24,
+      "histogramas": 28,
+      "mosaicos": 4,
+      "csv": 1,
+      "json": 1
+    }
+  }
+}

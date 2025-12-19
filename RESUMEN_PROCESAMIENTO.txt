@@ -1,0 +1,53 @@
+================================================================================
+RESUMEN DE PROCESAMIENTO COMPLETO
+================================================================================
+Fecha: 2025-12-18 21:59:16
+================================================================================
+
+IMAGENES PROCESADAS:
+--------------------------------------------------------------------------------
+  - imagen_1_5172.png
+  - imagen_2_4530.png
+  - imagen_3_1602.png
+  - imagen_4_4877.png
+
+Total: 4 imagen(es)
+
+TECNICAS APLICADAS:
+--------------------------------------------------------------------------------
+1. Corrección Gamma
+   Ajuste de brillo mediante s = c·r^γ
+   Carpeta: correcciones_gamma/
+
+2. Transformación Logarítmica
+   Compresión de rango dinámico s = c·log(1+r)
+   Carpeta: transformaciones_logaritmicas/
+
+3. Ecualización de Histograma
+   Redistribución de intensidades mediante CDF
+   Carpeta: ecualizacion_histograma/
+
+4. Estiramiento Lineal
+   Normalización al rango completo [0,1]
+   Carpeta: estiramiento_lineal/
+
+5. Estiramiento No Lineal
+   Función sigmoide para contraste selectivo
+   Carpeta: estiramiento_no_lineal/
+
+6. Transformación Negativa
+   Inversión de intensidades s = 255 - r
+   Carpeta: transformaciones_negativas/
+
+TIEMPOS DE EJECUCION:
+--------------------------------------------------------------------------------
+  Corrección Gamma                 2.56s
+  Transformación Logarítmica       1.65s
+  Ecualización de Histograma       1.33s
+  Estiramiento Lineal              3.90s
+  Estiramiento No Lineal           4.35s
+  Transformación Negativa          3.71s
+
+  TOTAL                           17.51s
+
+================================================================================

@@ -1,0 +1,30 @@
+Ecualización de Histograma
+============================================================
+Archivo: imagen_3_1602.png
+Dimensiones: (720, 1080)
+
+IMAGEN ORIGINAL:
+  Rango dinámico: 0.9961
+  Desviación estándar: 0.0753
+  Entropía: 3.9771
+
+IMAGEN ECUALIZADA:
+  Rango dinámico: 0.8942
+  Desviación estándar: 0.2778
+  Entropía: 3.8152
+
+MÉTRICAS DE CALIDAD:
+  SSIM: 0.0285 (1.0 = idénticas)
+  SNR: 17.1348 dB
+
+DIFERENCIAS (Ecualizada - Original):
+  Δ Rango: -0.1019
+  Δ Desviación estándar: +0.2025
+  Δ Entropía: -0.1619
+
+INTERPRETACIÓN:
+  La ecualización de histograma:
+  - Redistribuye intensidades uniformemente
+  - Mejora el contraste global
+  - Maximiza el uso del rango dinámico
+  - Útil para imágenes con bajo contraste

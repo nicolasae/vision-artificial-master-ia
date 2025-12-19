@@ -1,0 +1,30 @@
+Corrección Gamma (γ = 0.3) - Método Normalizado
+============================================================
+Archivo: imagen_3_1602.png
+Dimensiones: (720, 1080, 3)
+Factor de escala (c): 1.0
+Procesamiento por canal: Sí
+Clipping aplicado: Sí
+
+IMAGEN ORIGINAL:
+  Rango dinámico: 1.0000
+  Desviación estándar: 0.0778
+  Entropía: 3.9894
+
+IMAGEN PROCESADA:
+  Rango dinámico: 1.0000
+  Desviación estándar: 0.1246
+  Entropía: 3.9696
+
+MÉTRICAS DE CALIDAD:
+  SSIM: 0.1175 (1.0 = idénticas)
+  SNR: 11.4415 dB
+
+DIFERENCIAS (Procesada - Original):
+  Δ Rango: +0.0000
+  Δ Desviación estándar: +0.0469
+  Δ Entropía: -0.0198
+
+INTERPRETACIÓN:
+  Gamma=0.3 < 1: Expande regiones oscuras (aclara)
+  Menor entropía: Imagen más uniforme/simple

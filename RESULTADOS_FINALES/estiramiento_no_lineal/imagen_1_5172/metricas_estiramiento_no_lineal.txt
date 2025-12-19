@@ -1,0 +1,69 @@
+======================================================================
+MÉTRICAS DE ESTIRAMIENTO NO LINEAL - imagen_1_5172
+======================================================================
+
+ESTIRAMIENTO NO LINEAL (SIGMOIDE):
+----------------------------------------------------------------------
+Fórmula: s = a / (1 + (K/r)^e)
+Parámetros: a=1, K=0.15, e=1.5
+
+Comportamiento:
+  • Comprime los extremos (valores muy oscuros y muy claros)
+  • Estira el centro (valores alrededor del umbral K={K})
+  • La curva sigmoide crea una transición suave en forma de 'S'
+
+MÉTRICAS ORIGINALES:
+----------------------------------------------------------------------
+Rango dinámico:        1.0000
+Desviación estándar:   0.0665
+Entropía:              3.2943
+Contraste Michelson:   1.0000
+Uniformidad hist.:     0.9725
+
+MÉTRICAS PROCESADAS:
+----------------------------------------------------------------------
+Rango dinámico:        0.9451
+Desviación estándar:   0.1213
+Entropía:              4.2206
+Contraste Michelson:   1.0000
+Uniformidad hist.:     0.9770
+
+DIFERENCIAS (Procesada - Original):
+----------------------------------------------------------------------
+Δ Rango dinámico:      -0.0549
+Δ Desviación estándar: +0.0548
+  → Aumento de contraste
+
+Δ Entropía:            +0.9263
+  → Más información en la imagen
+
+Δ Contraste Michelson: -0.0000
+Δ Uniformidad hist.:   +0.0045
+
+MÉTRICAS DE CALIDAD:
+----------------------------------------------------------------------
+SSIM (similitud estructural): 0.8290
+  → Valor cercano a 1 indica alta similitud con la original
+
+SNR (relación señal-ruido): -0.42 dB
+  → SNR bajo: posible degradación
+
+INTERPRETACIÓN:
+----------------------------------------------------------------------
+El estiramiento no lineal (sigmoide) modifica el contraste de
+forma selectiva, creando una curva en 'S':
+
+• ZONA OSCURA (r < K): Compresión hacia el negro
+  Los valores por debajo de K=0.15 se comprimen, reduciendo
+  la variabilidad en las sombras.
+
+• ZONA MEDIA (r ≈ K=0.15): Estiramiento máximo
+  Los valores cercanos a K=0.15 experimentan el mayor cambio
+  de contraste, mejorando la visibilidad de detalles.
+
+• ZONA CLARA (r > K): Compresión hacia el blanco
+  Los valores por encima de K=0.15 se comprimen, reduciendo
+  la variabilidad en las altas luces.
+
+El exponente e=1.5 controla la pendiente de la transición.
+Valores más altos de 'e' crean cambios más bruscos (casi binarios).

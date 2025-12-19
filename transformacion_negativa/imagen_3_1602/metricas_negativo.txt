@@ -1,0 +1,51 @@
+======================================================================
+MÉTRICAS DE TRANSFORMACIÓN NEGATIVA - imagen_3_1602
+======================================================================
+
+TRANSFORMACIÓN NEGATIVA:
+----------------------------------------------------------------------
+Fórmula: s = (L - 1) - r
+Donde L = 255 (valor máximo de intensidad)
+
+Comportamiento:
+  • Píxeles blancos (255) → Píxeles negros (0)
+  • Píxeles negros (0) → Píxeles blancos (255)
+  • Inversión completa de niveles de gris
+
+APLICACIONES:
+----------------------------------------------------------------------
+• Mamografías: El ojo humano distingue mejor ciertos detalles
+  cuando el contraste se invierte. Las calcificaciones o tejidos
+  densos aparecen brillantes en la original; al invertir, el
+  tejido denso se vuelve oscuro y el fondo claro, facilitando
+  la detección de anomalías sutiles.
+
+• Radiografías: Mejor visualización de estructuras óseas
+• Astronomía: Realzar detalles en imágenes espaciales
+
+MÉTRICAS DE CALIDAD:
+----------------------------------------------------------------------
+SSIM (similitud estructural): -0.0090
+  → SSIM bajo es esperado (inversión total de intensidades)
+
+SNR (relación señal-ruido): -21.42 dB
+
+Rango dinámico original: [0, 255]
+Rango dinámico procesado: [0, 255]
+
+Desviación estándar original: 19.2100
+Desviación estándar procesada: 18.6859
+  → La std se mantiene igual (inversión preserva distribución)
+
+Entropía original: 3.9819
+Entropía procesada: 3.9885
+  → La entropía se mantiene igual (misma información)
+
+OBSERVACIONES:
+----------------------------------------------------------------------
+El negativo es una transformación reversible:
+  Aplicar negativo dos veces recupera la imagen original
+  s = (255 - r)  →  s' = (255 - s) = (255 - (255 - r)) = r
+
+El histograma del negativo es el reflejo del histograma original
+respecto al eje vertical en el punto medio (127.5).
